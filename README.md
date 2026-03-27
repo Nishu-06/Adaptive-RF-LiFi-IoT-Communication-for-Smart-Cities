@@ -33,5 +33,14 @@ To start the interactive frontend dashboard:
 ```bash
 streamlit run dashboard.py
 ```
+##  Author
+
+**Nishu Kumari**
+
+* 📧 Email: [kumarinishu407@gmail.com](mailto:kumarinishu407@gmail.com)
+* 🔗 ORCID: [https://orcid.org/0009-0009-8145-7195](https://orcid.org/0009-0009-8145-7195)
+* 💻 GitHub: [https://github.com/Nishu-06](https://github.com/Nishu-06)
+
+---
 
 This will launch a local web server (typically running on `localhost:8501`). Open this address in your browser to interact with the Single Device Tester and to run large scale (100-1000 node) city-wide simulations.
